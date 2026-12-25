@@ -1,0 +1,11 @@
+{
+    "name": "VoxelGlow.Editor",
+    "rootNamespace": "VoxelGlow.Editor",
+    "references": [
+        "VoxelGlow",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}
